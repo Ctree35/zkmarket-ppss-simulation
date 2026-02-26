@@ -1,0 +1,5 @@
+mechanism,regime,rounds,mean_utilization,mean_payout_ratio,mean_operator_margin,mean_eligible_share,mean_avg_miner_utility
+PPS,normal,100,0.639458,0.157018,602.256101,0.162000,0.530370
+PPS,overall,100,0.639458,0.157018,602.256101,0.162000,0.530370
+PPSS,normal,100,0.667585,0.182141,585.181733,0.193400,0.772427
+PPSS,overall,100,0.667585,0.182141,585.181733,0.193400,0.772427
